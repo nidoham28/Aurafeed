@@ -1,14 +1,14 @@
-package com.nidoham.aurafeed
-
-import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.*
 import androidx.compose.ui.tooling.preview.Preview
+import core.design.theme.AppTheme
+import core.design.theme.ThemeMode
 import org.jetbrains.compose.reload.DevelopmentEntryPoint
 
-@Composable
 @Preview
 @DevelopmentEntryPoint
+@Composable
 fun App() {
-    MaterialTheme {
+    AppTheme(mode = ThemeMode.SYSTEM) {
+        // Your application UI
     }
 }

@@ -10,4 +10,4 @@ dependencies:
 settings:
   compose: enabled
   jvm:
-    mainClass: com.nidoham.aurafeed.MainKt
+    mainClass: MainKt
