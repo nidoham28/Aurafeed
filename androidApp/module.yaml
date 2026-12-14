@@ -11,3 +11,6 @@ settings:
   android:
     namespace: com.nidoham.aurafeed
     applicationId: com.nidoham.aurafeed
+    
+    versionCode: 1
+    versionName: 1.0

@@ -34,7 +34,11 @@ fun AppNavigation() {
         entryProvider = entryProvider {
 
             entry<Splash> {
-                SplashScreen()
+                SplashScreen(
+                    onTimeout = {
+                        backStack.add(AUTH)
+                    }
+                )
             }
 
             entry<AUTH> {
