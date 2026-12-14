@@ -3,6 +3,8 @@ product:
   platforms: [ jvm, android, iosArm64, iosSimulatorArm64, wasmJs ]
 
 dependencies:
+  - $libs.jetbrains.navigation3.ui
+
   - $compose.runtime
   - $compose.foundation
   - $compose.material3
@@ -23,3 +25,7 @@ settings:
       packageName: com.nidoham.aurafeed.resources
       # Generate public accessors so other modules (and previews) can use Res.*
       exposedAccessors: true
+      
+  kotlin: 
+    serialization:
+        enabled: true
