@@ -1,4 +1,4 @@
-package core.features.splash.screen
+package features.splash.screen
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.tween
@@ -26,6 +26,7 @@ import com.nidoham.aurafeed.resources.Res
 import com.nidoham.aurafeed.resources.app_icon
 import kotlinx.coroutines.delay
 import org.jetbrains.compose.resources.painterResource
+import kotlin.time.Duration.Companion.milliseconds
 
 @Composable
 fun SplashScreen(onTimeout: () -> Unit) {
@@ -34,11 +35,11 @@ fun SplashScreen(onTimeout: () -> Unit) {
     var gradientVisible by remember { mutableStateOf(false) }
 
     LaunchedEffect(Unit) {
-        delay(100)
+        delay(100.milliseconds)
         gradientVisible = true
-        delay(200)
+        delay(200.milliseconds)
         logoVisible = true
-        delay(2000) // Total splash duration: 2.3 seconds
+        delay(2000.milliseconds) // Total splash duration: 2.3 seconds
         onTimeout()
     }
 

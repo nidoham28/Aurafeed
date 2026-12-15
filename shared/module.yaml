@@ -3,7 +3,16 @@ product:
   platforms: [ jvm, android, iosArm64, iosSimulatorArm64, wasmJs ]
 
 dependencies:
+  - bom: io.github.jan-tennert.supabase:bom:3.2.6
+  - bom: io.ktor:ktor-bom:3.3.1
   - $libs.jetbrains.navigation3.ui
+  - $libs.compose.material.icons.extended
+  - $libs.supabase.auth.kt
+  - $libs.supabase.postgrest.kt
+  - $libs.supabase.realtime.kt
+  - $libs.supabase.storage.kt
+  - $libs.supabase.functions.kt
+  - $libs.ktor.client.core
 
   - $compose.runtime
   - $compose.foundation
@@ -17,6 +26,16 @@ dependencies:
 
 dependencies@android:
   - $compose.uiTooling
+  - $libs.ktor.client.cio
+
+dependencies@jvm:
+  - $libs.ktor.client.cio
+
+dependencies@ios:
+  - $libs.ktor.client.darwin
+
+dependencies@wasmJs:
+  - $libs.ktor.client.js
 
 settings:
   compose:

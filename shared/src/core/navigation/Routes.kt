@@ -10,7 +10,7 @@ sealed interface Route : NavKey
 data object Splash : Route
 
 @Serializable
-data object AUTH : Route
+data object Auth : Route
 
 @Serializable
 data object Main : Route

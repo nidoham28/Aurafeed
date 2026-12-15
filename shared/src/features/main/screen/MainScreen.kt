@@ -1,4 +1,4 @@
-package core.features.main.screen
+package features.main.screen
 
 import androidx.compose.runtime.Composable
 
